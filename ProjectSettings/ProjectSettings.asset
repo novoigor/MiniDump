@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: 602cf716fd721c5480f5400014119087
+  companyName: MiniDumpStudio
+  productName: Mini-svalka
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  defaultWebScreenWidth: 1280
+  defaultWebScreenHeight: 720
+  runInBackground: 1
+  fullscreenMode: 3
+  resizableWindow: 1
+  bundleVersion: 0.1.0
+  colorSpace: 0
+  activeInputHandler: 0
+  applicationIdentifier:
+    Standalone: com.minidump.cleanup
